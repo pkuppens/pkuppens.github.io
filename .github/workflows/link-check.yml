@@ -39,8 +39,8 @@ jobs:
           args: >-
             --config lychee.toml
             --root-dir ${{ github.workspace }}/public
-            public/trainings/**/*.html
-            docs/**/*.md
+            'public/trainings/**/*.html'
+            'docs/**/*.md'
             README.md
             CONTEXT.md
           fail: true
